@@ -1,6 +1,6 @@
 [versions]
 minecraft = "26.3"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 fabric-language-kotlin = "1.14.2+kotlin.2.4.21"
 fabric-api = "0.165.0+26.3"
 loader = "0.20.1"
